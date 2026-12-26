@@ -22,7 +22,7 @@ namespace Tyuiu.PuzeychukYA.Sprint5.Task0.V11.Lib
 
             File.WriteAllText(
                 path,
-                res.ToString("F3", CultureInfo.InvariantCulture)
+                res.ToString("F3", new CultureInfo("ru-RU"))
             );
 
             return path;

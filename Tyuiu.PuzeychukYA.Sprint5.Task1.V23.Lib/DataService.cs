@@ -1,5 +1,4 @@
 ﻿using System;
-using System.Globalization;
 using System.IO;
 using System.Text;
 using tyuiu.cources.programming.interfaces.Sprint5;
@@ -36,7 +35,7 @@ namespace Tyuiu.PuzeychukYA.Sprint5.Task1.V23.Lib
 
                 y = Math.Round(y, 2);
 
-                result.AppendLine(y.ToString("F2", CultureInfo.InvariantCulture));
+                result.AppendLine(y.ToString("0.##"));
             }
 
             File.WriteAllText(path, result.ToString());
